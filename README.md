@@ -67,6 +67,4 @@ TicTacToe/
 5. If all squares are filled and no player has 3 in a row, the game is a draw.
 6. Click the "Reset Game" button at the bottom to clear the board and play again.
 
-## License
 
-This project is open-source and available under the MIT License.
